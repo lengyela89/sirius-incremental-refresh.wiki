@@ -7,7 +7,7 @@ This repo only contains example and measurement util projects. To try out the in
  1. From the _sirius-custom_ repository's _sirius-incremental-refresh_v3.1.4-custom_ branch (https://github.com/lengyela89/sirius-custom) import
   - _org.eclipse.sirius.diagram_ project into the **host eclipse**.
 
-### Examples
+### Example
  1. From the https://github.com/viatra/org.eclipse.viatra.examples repository import
   - _/cps/domains/org.eclipse.viatra.examples.cps.model_
   - _/cps/domains/org.eclipse.viatra.examples.cps.deployment_
