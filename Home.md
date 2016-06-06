@@ -15,4 +15,6 @@ The tool currently only supports
  - Element-based edge mapping
  - Relation-based edge mapping.
 
-In these cases for the _Semantic Candidates Expression / Source Finder Expression / Target Finder Expression_ you have to use the _VIATRA Query Language_ (for language details [see here](http://wiki.eclipse.org/VIATRA/Query/UserDocumentation/QueryLanguage), for working example see CPS example's viewpoint specification model).
+In these cases for the _Semantic Candidates Expression / Source Finder Expression / Target Finder Expression_ you have to use the _VIATRA Query Language_ (for language details [see here](http://wiki.eclipse.org/VIATRA/Query/UserDocumentation/QueryLanguage), for working example see CPS example's viewpoint specification model). As only the above-mentioned expressions are used currently by the incremental refresh, for the rest of the expression properties (label, size, etc.) the built-in languages (AQL, OCL, etc.) can be used.
+
+In contrast with the _Sirius'_ currently used solution, the modification of the diagram definition (_viewpoint specification model_) won't cause the refreshing of the opened representations, because it's not yet supported.
