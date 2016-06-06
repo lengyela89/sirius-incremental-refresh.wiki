@@ -1,5 +1,6 @@
-### Installation guide
+This page describes the step-by-step installation guide for the _sirius-incremental-refresh_ tool and for an example.
 
+### Installation guide
 This repo only contains example and measurement util projects. To try out the incremental refresh, please follow the steps below:
  1. From the _iq-sirius-integration_ repository's _v3.0.0_ barnch (https://github.com/viatra/iq-sirius-integration) import
   - _hu.bme.mit.inf.eclipse.logging.utils_
