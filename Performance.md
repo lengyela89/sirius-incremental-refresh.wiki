@@ -1,4 +1,4 @@
-On this page, the performance of the incremental refresh solution will be presented. We measured every case five times, and took the average of the results. This values will be seen on the diagrams below.
+On this page, the comparison of the _Sirius' current refresh solution_ and the _incremental refresh solution_ will be described in terms of performance. We measured every case five times, and took the average of the results. This values will be seen on the diagrams below.
 
 The table below shows the main properties of the _semantic model_ and the size of the derived _sirius notation model_. The used _semantic model_ was created by copying the content of the root element multiple (1x, 10x, 25x, ...) times.
 
